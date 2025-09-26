@@ -1,0 +1,10 @@
+<!DOCTYPE HTML>
+<html lang="es-ES">
+<head>
+	<meta charset="UTF-8">
+	<title>Admin Empleados</title>
+</head>
+<body>
+	<h1 class="text-info text-center">Bienvenido a la página de administración de Empleados</h1>
+</body>
+</html>

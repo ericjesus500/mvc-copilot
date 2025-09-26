@@ -1,0 +1,90 @@
+/* Estilos del Sidebar */
+*{
+	padding:0;
+	margin:0;
+	text-decoration: none;
+}
+
+ul {
+  list-style: none; 
+}
+
+.menu {
+  max-width: 480px;
+  margin: 0 auto;
+  list-style: none;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c3e50;
+  color: white;
+  width: 100%;
+  padding: 14px 20px;
+  border: none;
+  
+}
+
+.toggle .arrow {
+  transition: transform 0.3s ease;
+}
+
+.toggle.active .arrow {
+  transform: rotate(90deg);
+  animation: bounceArrow 0.4s ease;
+}
+
+@keyframes bounceArrow {
+  0% { transform: rotate(90deg) scale(1); }
+  50% { transform: rotate(90deg) scale(1.15); }
+  100% { transform: rotate(90deg) scale(1); }
+}
+
+.submenu {
+  overflow: hidden;
+  display: none;
+  opacity: 0;
+  background: #ecf0f1;		  
+}
+
+.submenu li{
+	margin-left: -35px;
+}
+
+.submenu li a {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #2c3e50;
+  border-bottom: 1px solid #ccc;
+  transition: background 0.3s;
+}
+
+.submenu li a:hover {
+  background: #d6f0ff;
+}
+
+.submenu li a.selected {
+  background-color: #3498db;
+  color: white;
+  margin-left: -5px;  
+}
+@media (max-width: 600px) {
+  .menu {
+	font-size: 14px;
+  }
+
+  .toggle {
+	padding: 12px;
+  }
+
+  .arrow {
+	font-size: 16px;
+  }
+}
+
+/* Fin Estilos del Sidebar */

@@ -1,0 +1,13 @@
+{
+    "require": {
+        "twbs/bootstrap": "5.0.2",
+        "twbs/bootstrap-icons": "^1.13",
+        "phpmailer/phpmailer": "^6.10"
+    },
+    
+    "autoload": {
+      "psr-4": {
+        "App\\": "app/"
+      }
+    }
+}

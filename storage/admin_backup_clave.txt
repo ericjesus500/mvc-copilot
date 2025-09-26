@@ -1,0 +1,6 @@
+Este archivo contiene tu respaldo cifrado fundacional del administrador.
+No lo compartas.
+
+Clave de restauración: 223a1a4c28365492e4995bf4da2797d6
+Archivo: admin_backup.gesc
+Fecha de respaldo: 2025-07-26 06:59:01
